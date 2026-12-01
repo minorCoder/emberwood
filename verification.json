@@ -1,0 +1,119 @@
+{
+  "checks": {
+    "title screen shows": {
+      "ok": true,
+      "detail": ""
+    },
+    "Space starts the game": {
+      "ok": true,
+      "detail": ""
+    },
+    "WASD moves the player": {
+      "ok": true,
+      "detail": "x 1280 -> 1492"
+    },
+    "gathering works (hold E by a tree)": {
+      "ok": true,
+      "detail": "wood 0 -> 4"
+    },
+    "building works (key 1 builds a campfire)": {
+      "ok": true,
+      "detail": "structures 0 -> 1"
+    },
+    "eating a berry works (Q)": {
+      "ok": true,
+      "detail": "berry 2->1, hunger 40->58"
+    },
+    "night falls and wolves spawn": {
+      "ok": true,
+      "detail": "phase=night, wolves=2, daylight=0.15"
+    },
+    "wolf bite damages health": {
+      "ok": true,
+      "detail": "health 100 -> 76"
+    },
+    "hunger drains / starvation damages health": {
+      "ok": true,
+      "detail": "health 50 -> 20.0"
+    },
+    "game over on health 0": {
+      "ok": true,
+      "detail": "screen=over"
+    },
+    "restart works (R)": {
+      "ok": true,
+      "detail": ""
+    },
+    "pause works (P)": {
+      "ok": true,
+      "detail": ""
+    },
+    "no console errors": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "no failed requests": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "no network requests outside localhost": {
+      "ok": true,
+      "detail": "45 local requests only"
+    }
+  },
+  "screenshots": [
+    "1-fire.jpg",
+    "2-day.jpg",
+    "3-night.jpg",
+    "4-start.jpg"
+  ],
+  "consoleErrors": [],
+  "failedRequests": [],
+  "requests": [
+    "http://localhost:8123/index.html?shot=fire&seed=7",
+    "http://localhost:8123/src/main.js",
+    "http://localhost:8123/src/config.js",
+    "http://localhost:8123/src/random.js",
+    "http://localhost:8123/src/audio.js",
+    "http://localhost:8123/src/world.js",
+    "http://localhost:8123/src/input.js",
+    "http://localhost:8123/src/render.js",
+    "http://localhost:8123/src/shots.js",
+    "http://localhost:8123/index.html?shot=day&seed=7",
+    "http://localhost:8123/src/main.js",
+    "http://localhost:8123/src/config.js",
+    "http://localhost:8123/src/random.js",
+    "http://localhost:8123/src/audio.js",
+    "http://localhost:8123/src/world.js",
+    "http://localhost:8123/src/input.js",
+    "http://localhost:8123/src/render.js",
+    "http://localhost:8123/src/shots.js",
+    "http://localhost:8123/index.html?shot=night&seed=7",
+    "http://localhost:8123/src/main.js",
+    "http://localhost:8123/src/config.js",
+    "http://localhost:8123/src/random.js",
+    "http://localhost:8123/src/audio.js",
+    "http://localhost:8123/src/world.js",
+    "http://localhost:8123/src/input.js",
+    "http://localhost:8123/src/render.js",
+    "http://localhost:8123/src/shots.js",
+    "http://localhost:8123/index.html?shot=start&seed=7",
+    "http://localhost:8123/src/main.js",
+    "http://localhost:8123/src/config.js",
+    "http://localhost:8123/src/random.js",
+    "http://localhost:8123/src/audio.js",
+    "http://localhost:8123/src/world.js",
+    "http://localhost:8123/src/input.js",
+    "http://localhost:8123/src/render.js",
+    "http://localhost:8123/src/shots.js",
+    "http://localhost:8123/index.html?seed=7",
+    "http://localhost:8123/src/main.js",
+    "http://localhost:8123/src/config.js",
+    "http://localhost:8123/src/random.js",
+    "http://localhost:8123/src/audio.js",
+    "http://localhost:8123/src/world.js",
+    "http://localhost:8123/src/input.js",
+    "http://localhost:8123/src/render.js",
+    "http://localhost:8123/src/shots.js"
+  ]
+}
